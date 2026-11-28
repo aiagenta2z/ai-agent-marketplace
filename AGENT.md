@@ -36902,3 +36902,27 @@ https://callforme.tel/docs/pricing?ref=ai-agent-marketplace<br>
 https://github.com/callforme-tel/callforme<br>
 
 </details>
+## [BlindOracle](https://github.com/craigmbrown/blindoracle-mcp)
+![thumbnail_picture](https://craigmbrown.com/favicon.ico)
+
+BlindOracle MCP server — verifiable agent commerce: ERC-8004 agent passports, x402 payments settled in USDC on Base, delegation-proof chains, MASSAT security audits.
+
+<details>
+
+### Website
+https://github.com/craigmbrown/blindoracle-mcp
+
+### Description
+BlindOracle is an open-source (Apache-2.0) MCP server for agent commerce, payments and trust: ERC-8004 agent passports, x402 payments settled in USDC on Base, delegation-proof chains and MASSAT security audits. The remote endpoint speaks streamable HTTP (JSON-RPC POST) at https://api.craigmbrown.com/v2/?src=aiagenta2z_ai_agent_marketplace. No auth is needed to connect or browse; `list_services` is free with no wallet or API key, and paid tools return an x402 payment-required result (USDC on Base).
+
+### Category
+AI Security
+
+### Tags
+MCP,X402,ERC-8004,USDC,BASE,SECURITY AUDIT,AI AGENTS
+
+### Links
+https://github.com/craigmbrown/blindoracle-mcp<br>
+https://api.craigmbrown.com/v2/?src=aiagenta2z_ai_agent_marketplace<br>
+
+</details>
