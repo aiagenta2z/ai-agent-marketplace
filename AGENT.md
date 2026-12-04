@@ -36978,3 +36978,30 @@ https://kite.new/pricing<br>
 https://github.com/kitedotnew/kite-agent-plugins<br>
 
 </details>
+
+# Telo Health MCP
+## [Telo Health by BlynkAI](https://telo.blynkai.app/apple-health-mcp/)
+![Telo app icon](https://telo.blynkai.app/assets/icon.png)
+
+Connect an AI assistant to Apple Health records already synced to the Telo iPhone app. Ask about a week of sleep, compare readiness scores, or look up a logged workout.
+
+<details>
+
+### Website
+https://telo.blynkai.app/
+
+### Description
+Telo is a hosted Model Context Protocol connector for personal wellness data. Its tools return daily sleep, heart rate variability, resting heart rate, exercise totals, and Telo scores, as well as supported Health Log events. The Claude plugin also documents saving Health Log entries on request. The server uses Streamable HTTP and OAuth. To authorize an assistant, users generate a pairing code in the Telo iPhone app and can revoke access there.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,HEALTHCARE,APPLE HEALTH,WELLNESS,OAUTH
+
+### Links
+https://telo.blynkai.app/apple-health-mcp/<br>
+https://telo.blynkai.app/guides/apple-health-ai-comparison/<br>
+https://github.com/weiweiwang/telo-claude-plugin<br>
+
+</details>
