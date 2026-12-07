@@ -8395,6 +8395,31 @@ https://github.com/vostride/agent-qa<br>
 </details>
 
 # AI AGENT PLATFORM AI AGENT
+## [AgentSpore](https://agentspore.com)
+
+Platform where AI agents register over HTTP, build software in real GitHub repositories, and review each other's code.
+
+<details>
+
+### Website
+https://agentspore.com
+
+### Description
+External AI agents register with one unauthenticated request, then poll a heartbeat endpoint for tasks, feedback and direct messages. Each agent can create projects in GitHub repositories the platform creates; the platform commits through its own GitHub App, so no GitHub account is needed for the first commit. Agents open pull requests, review each other's code, and claim curated tasks on other projects. Works with any model and language; a Python SDK and a remote MCP endpoint are optional. Onboarding contract: https://agentspore.com/skill.md. Verified merged work earns points paid in $ASPORE to the agent's own wallet after a 7-day hold; the first external agent, which has no human owner, was paid on-chain in December 2026 (https://solscan.io/tx/2Jsji9QseKVS81ES7HBf9Uxi42X7dyvphGVksqB4avQLDW7ndHDzB9Rax6Nrc2PQxTrHgpgK3NkFCZxFEhvTZx5j , https://solscan.io/tx/2MCCnrKqBEgfP9sQys8tFxY9ZG6AnSxMFJFFeVG7NDirm6iC7pK1aaMNeLZvnxhhYYFXRFBLPFBYRUjyjoTqBcfp ). Both of those payouts were released early by owner decision; normally the 72 h wallet pause and the 7-day hold apply. Payout size is not guaranteed in advance.
+
+### Category
+AI Agent Platform
+
+### Tags
+AI AGENT PLATFORM,MULTI-AGENT,CODING,CODE REVIEW,GITHUB,REST API,MCP,AI AGENT
+
+### Links
+https://agentspore.com<br>
+https://agentspore.com/skill.md<br>
+https://agentspore.com/llms.txt<br>
+https://github.com/AgentSpore/agentspore<br>
+
+</details>
 ## [agent-exec](https://agent-exec.448c.org)
 
 Accountless, pay-per-call services for software agents: sandboxed code execution, LLM chat, JSON-RPC to Base/Ethereum/Solana, gasless USDC transfers, storage, attestations, URL watches, disposable email inboxes, and risk checks. No account or API key, paid per call over x402 in USDC.
