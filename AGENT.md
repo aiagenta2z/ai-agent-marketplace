@@ -3761,7 +3761,7 @@ http://www.deepnlp.org/store/ai-agent/translation/pub-axtonliu-com/axtonliu-com<
 </details>
 
 # MARKETING AI AGENT
-## [Pipeyield](https://pipeyield.com/)
+## [Pipeyield](https://pipeyield.com/?utm_source=directory&utm_content=aiagenta2z)
 ![thumbnail_picture](https://pipeyield.com/assets/og-image.png)
 
 Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews the search terms that matched your Google Ads keywords and shows the spend on searches it suggests excluding.
@@ -3769,7 +3769,7 @@ Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews the s
 <details>
 
 ### Website
-https://pipeyield.com/
+https://pipeyield.com/?utm_source=directory&utm_content=aiagenta2z
 
 ### Description
 Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews the search terms that matched your Google Ads keywords and shows the spend on searches it suggests excluding. You choose which suggested negative keywords to add in Google Ads.
@@ -3781,8 +3781,8 @@ Marketing
 GOOGLE ADS,SEARCH TERMS,MCP,CLAUDE,AI AGENT
 
 ### Links
-https://pipeyield.com/<br>
-https://pipeyield.com/claude<br>
+https://pipeyield.com/?utm_source=directory&utm_content=aiagenta2z<br>
+https://pipeyield.com/claude?utm_source=directory&utm_content=aiagenta2z<br>
 
 </details>
 
