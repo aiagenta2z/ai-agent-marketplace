@@ -36978,3 +36978,32 @@ https://kite.new/pricing<br>
 https://github.com/kitedotnew/kite-agent-plugins<br>
 
 </details>
+
+
+# VIDMOAT
+## [Vidmoat](https://www.vidmoat.com/)
+![Vidmoat logo](https://www.vidmoat.com/favicon.ico)
+
+Hosted AI video editor with an agent built in: describe the edit in chat and it builds it on a real, editable timeline you can review and adjust by hand. Also available to Claude, ChatGPT and Cursor through the hosted Vidmoat MCP server.
+
+<details>
+
+### Website
+https://www.vidmoat.com/
+
+### Description
+Vidmoat is a hosted AI video editor. You describe the edit in chat and its agent builds it on a real, editable timeline that you can review and adjust by hand. It writes word-timed captions, grades and matches colour, cleans audio and ducks music, generates voiceovers, reframes for vertical video, and renders up to 4K depending on plan. Developers and agents can use the REST API (https://api.vidmoat.com/v1, OpenAPI spec at https://api.vidmoat.com/openapi.json) and the hosted remote MCP server (https://api.vidmoat.com/api/mcp, Official MCP Registry: com.vidmoat/vidmoat). Test API keys are free on every plan; live API and MCP access need the Studio plan ($49/month) or above. Free Hobby plan; Creator $19/month; Team $29/seat (min 3); custom Enterprise.
+
+### Category
+Video Editing / AI Agents
+
+### Tags
+AI VIDEO EDITOR,VIDEO EDITING,MCP,API,AI AGENT
+
+### Links
+https://www.vidmoat.com/<br>
+https://www.vidmoat.com/pricing<br>
+https://developer.vidmoat.com/developer<br>
+https://api.vidmoat.com/openapi.json<br>
+
+</details>
