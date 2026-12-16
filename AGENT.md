@@ -14985,6 +14985,34 @@ http://www.deepnlp.org/store/ai-agent/healthcare/pub-commure/commure<br>
 
 </details>
 
+## [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)
+![thumbnail_picture](https://healthvietnam.com/health-vietnam-share.png)
+
+Evidence-based 15-language health reference directory (8 live editions + 7 gateways), 5 installable AI Agent Skills (`SKILL.md`), 16 core (41 total) browser-private clinical calculators, and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`). Informational, non-diagnostic (`CC BY 4.0`).
+
+<details>
+
+### Website
+https://healthvietnam.com/en/tools
+
+### Description
+Health Vietnam provides 5 installable clinical and nutrition Agent Skills (`SKILL.md`), a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools and 37 stateless calculators), 16 core (41 total) free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, VNHA/ESC blood pressure, SI unit converters), and an open 15-language health directory (8 live site editions + 7 gateway locales, `CC BY 4.0`). Informational and educational only; not medical advice or a diagnostic device.
+
+### Category
+Healthcare
+
+### Tags
+HEALTHCARE,MCP,AGENT SKILLS,CLINICAL CALCULATORS,NUTRITION,AI AGENT
+
+### Links
+https://github.com/healthvietnam/healthvietnam.com<br>
+https://healthvietnam.com/en/tools<br>
+https://healthvietnam.com/en/ai-agent<br>
+https://healthvietnam.com/mcp<br>
+https://healthvietnam.com/openapi.json<br>
+
+</details>
+
 # WEBSITE BUILDER AI AGENT
 ## [b12](https://www.b12.io/ai-website-agents/)
 ![thumbnail_picture](https://th.bing.com/th?id=ODLS.d6392f6c-9686-4657-ad9b-333e2679bded&w=32&h=32&qlt=91&pcl=fffffa&o=6&pid=1.2)
