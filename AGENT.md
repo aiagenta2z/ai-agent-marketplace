@@ -3761,6 +3761,31 @@ http://www.deepnlp.org/store/ai-agent/translation/pub-axtonliu-com/axtonliu-com<
 </details>
 
 # MARKETING AI AGENT
+## [Improvado AI Agent](https://improvado.io/products/ai-agent)
+![Cross-channel campaign dashboard in Improvado](https://improvado.io/593ed35b7e7f144e5e0ec373/685d615ea056deda932a47d1_Marketing%20dashboard.webp)
+
+Compare campaign spend and conversions across the ad accounts connected to an Improvado workspace.
+
+<details>
+
+### Website
+https://improvado.io/products/ai-agent
+
+### Description
+A marketing analyst can ask which campaigns drove last week's change in cost per conversion, chart the results, and schedule a report. Answers depend on the sources connected to the workspace and the analyst's permissions. The hosted MCP server also makes those data available in compatible AI clients.
+
+### Category
+Marketing
+
+### Tags
+MARKETING ANALYTICS,ADVERTISING,REPORTING,MCP,AI AGENT
+
+### Links
+https://improvado.io/products/ai-agent<br>
+https://improvado.io/docs-section-topic/improvado-mcp<br>
+
+</details>
+
 ## [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet)
 ![thumbnail_picture](https://raw.githubusercontent.com/Xquik-dev/hermes-tweet/master/assets/icon.svg)
 
