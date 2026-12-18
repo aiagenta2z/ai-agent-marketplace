@@ -5537,6 +5537,38 @@ https://github.com/alexadams6ix/imagera-skills<br>
 
 </details>
 
+## [SpokesX](https://www.spokesx.com)
+![thumbnail_picture](https://www.spokesx.com/images/og-spokesx.png)
+
+Browser-based AI spokesperson video production and marketing workspace with a built-in SpokesX Agent for campaign planning, script drafting, reusable brand avatars, and pre-publish disclosure checks, plus 15 free no-login browser video utilities.
+
+<details>
+
+### Website
+https://www.spokesx.com
+
+### Description
+SpokesX (spokesx.com) is an AI spokesperson video production and marketing workspace for brands, growth teams, and agencies. Its built-in SpokesX Agent plans campaign angles, drafts spoken short-form video scripts, designs 9:16 and 16:9 talking-head videos with reusable AIGC spokesperson actors alongside prompt-based AI video and image generation inside isolated per-brand workspaces, shows credit quotes upfront before rendering, and runs pre-publish claim, rights, and synthetic-media disclosure reviews with direct MP4 downloads. Paid plans start at $35/mo billed yearly ($49/mo monthly; no free AI video generation tier), while 15 client-side browser calculators and generators at https://www.spokesx.com/tools (including the Video Chapters & Open Graph Social Card Generator and Video SEO Schema Generator) are free with no signup or file upload.
+
+### Category
+Video Generator
+
+### Tags
+VIDEO GENERATOR,AI AGENT,MARKETING,SPOKESPERSON VIDEO,SHORT-FORM VIDEO,TEXT TO VIDEO
+
+### Reviews
+https://www.spokesx.com
+
+### Links
+https://www.spokesx.com/<br>
+https://www.spokesx.com/tools<br>
+https://www.spokesx.com/tools/video-chapters-og-social-card-generator<br>
+https://www.spokesx.com/tools/video-seo-schema-generator<br>
+https://www.spokesx.com/pricing<br>
+https://www.spokesx.com/llms.txt<br>
+
+</details>
+
 ## [giz ai](https://www.giz.ai/ai-video-generator/)
 ![thumbnail_picture](https://th.bing.com/th?id=ODLS.2f875b40-2cb6-48c0-b595-34353e2ab9c1&w=32&h=32&qlt=91&pcl=fffffa&o=6&pid=1.2)
 
