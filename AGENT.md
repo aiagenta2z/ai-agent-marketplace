@@ -6617,6 +6617,34 @@ http://www.deepnlp.org/store/ai-agent/science/pub-argonne-national-laboratory/ar
 </details>
 
 # DATA ANALYSIS AI AGENT
+## [A7s Analytics (A7s.ai)](https://a7s.ai/)
+![A7s Analytics (A7s.ai) web and AI traffic analytics dashboard](https://a7s.ai/og.png)
+
+Web and AI traffic analytics for human visitors, AI crawlers, and AI referrals, with a hosted Streamable HTTP MCP server, read-only HTTP Stats API, and MIT-licensed offline audit skills.
+
+<details>
+
+### Website
+https://a7s.ai/
+
+### Description
+A7s Analytics (A7s.ai) is a hosted web and AI traffic analytics service using a lightweight (<2 KB gzipped) MIT-licensed browser tracker (`a7s.js`). AI agents (Claude, Claude Code, Codex, Cursor, and other MCP clients) connect to the hosted Streamable HTTP MCP server (`https://a7s.ai/mcp`, OAuth 2.1 PKCE or API key) or the read-only HTTP Stats API (`https://a7s.ai/docs/api`) to query human page views, AI crawler and assistant visits, conversion funnels, and Google Search Console data. The public repository (`https://github.com/A7s-AI/a7s`) provides multilingual documentation and MIT-licensed offline telemetry audit skills and CLI scripts. Free plan ($0, no credit card required): 100,000 human page views/month across 5 sites, 1 seat, 30-day raw event retention, and 100 MCP/HTTP API queries/month; AI crawler/bot visits and custom events are not billed (each has a fair-use cap of 1,000,000/month on Free). Paid plans (Indie from $9/month or $90/year; Pro from $19/month) add higher limits, full Google Search Console backfill, and native payment revenue attribution (Stripe, Creem, Waffo, Dodo Payments), as documented at https://a7s.ai/docs/plans-and-limits.
+
+### Category
+Data Analysis
+
+### Tags
+WEB ANALYTICS,AI TRAFFIC,DATA ANALYSIS,MCP,SEO,GEO,AGENT SKILLS,AI AGENT
+
+### Links
+https://a7s.ai/<br>
+https://a7s.ai/docs/mcp<br>
+https://a7s.ai/docs/api<br>
+https://a7s.ai/docs/plans-and-limits<br>
+https://github.com/A7s-AI/a7s<br>
+
+</details>
+
 ## [agentanalyst ai](https://agentanalyst.ai/)
 ![thumbnail_picture](https://th.bing.com/th?id=ODLS.A2450BEC-5595-40BA-9F13-D9EC6AB74B9F&w=32&h=32&qlt=91&pcl=fffffa&o=6&pid=1.2)
 
