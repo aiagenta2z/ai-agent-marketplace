@@ -37110,3 +37110,31 @@ https://github.com/craigmbrown/blindoracle-mcp<br>
 https://api.craigmbrown.com/v2/?src=aiagenta2z_ai_agent_marketplace<br>
 
 </details>
+# MAGIC HOUR
+## [Magic Hour](https://magichour.ai/)
+![thumbnail_picture](https://d28dkohlqf5vwj.cloudfront.net/open-graph/logo-social-noisy-spectrum.jpg)
+
+Magic Hour is a browser-based AI video, image, and audio creation and editing platform with a REST API, official SDKs, and a hosted Streamable HTTP MCP server for AI agents.
+
+<details>
+
+### Website
+https://magichour.ai/
+
+### Description
+Magic Hour (magichour.ai) is an AI video, image, and audio creation and editing platform for creators, teams, and developers. AI agents (Claude, Claude Code, Codex, Cursor, and other MCP clients) can connect to Magic Hour's hosted MCP server (https://mcp.magichour.ai/, OAuth 2.1 or API key) or REST API to run image-to-video, text-to-video, lip sync, face swap, AI image editing, and voice generation workflows with async project polling. Includes free signup credits; paid plans and usage-based API credits are documented at https://magichour.ai/pricing.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,AI AGENT,VIDEO GENERATION,IMAGE GENERATION,IMAGE TO VIDEO,LIP SYNC,AI AUDIO,MEDIA API
+
+### Links
+https://magichour.ai/<br>
+https://magichour.ai/mcp<br>
+https://docs.magichour.ai/<br>
+https://magichour.ai/pricing<br>
+https://github.com/magichourhq/magic-hour-mcp<br>
+
+</details>
