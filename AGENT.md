@@ -37138,3 +37138,37 @@ https://magichour.ai/pricing<br>
 https://github.com/magichourhq/magic-hour-mcp<br>
 
 </details>
+
+# echo99
+## [echo99](https://www.echo99.app/)
+![echo99 app icon](https://www.echo99.app/assets/images/1d8dd331f86bbeca16b2112b4f94ae07-apple-touch-icon.png)
+
+Free Mac meeting assistant that transcribes calls and summarizes them on-device. Search past calls, replay a sentence and turn it into a to-do linked to the audio.
+
+<details>
+
+### Website
+https://www.echo99.app/
+
+### Description
+echo99 records your microphone and the other side of a call on separate tracks. It works with Zoom, Google Meet and Microsoft Teams without a bot joining. After a call, it labels speakers and can summarize decisions, action items and open questions.
+
+To check a deadline, search for the project name and play the original exchange. Mark a line as a to-do to keep the speaker, timestamp and audio together in your notes.
+
+Transcription and summaries work offline after the initial model downloads. The app is free and proprietary, requires no account and runs on Intel and Apple silicon Macs with macOS 15 or later.
+
+### Category
+Productivity / Meeting Assistant
+
+### Tags
+MEETING ASSISTANT,TRANSCRIPTION,MEETING NOTES,MACOS,ON-DEVICE AI,FREE
+
+### Reviews
+[ZAVRENO overview](https://zavreno.ai/echo99-a-bot-free-on-device-mac-call-recorder-and-summarizer/)
+
+### Links
+https://www.echo99.app/<br>
+https://www.echo99.app/free-ai-note-taker<br>
+https://www.echo99.app/meeting-summaries-mac<br>
+
+</details>
