@@ -4162,6 +4162,34 @@ http://www.deepnlp.org/store/ai-agent/marketing/pub-dydas-com/dydas-com<br>
 </details>
 
 # AI SECURITY AI AGENT
+## [Scavenger Security Labs](https://api.leanupjs.org)
+![thumbnail_picture](https://api.leanupjs.org/favicon.ico)
+
+Pay-per-call on-chain, supply-chain, URL/SSRF, DNS, and MCP server security audit APIs for autonomous AI agents, available via Streamable HTTP MCP (`https://api.leanupjs.org/mcp`), A2A (`/.well-known/agent-card.json`), and x402 Base USDC micropayments (`$0.01-$0.03` per call).
+
+<details>
+
+### Website
+https://api.leanupjs.org
+
+### Description
+Scavenger Security Labs provides 8 deterministic security and on-chain intelligence endpoints for AI agents over REST (OpenAPI 3.1), Streamable HTTP MCP (`https://api.leanupjs.org/mcp`, zero-auth discovery via `initialize` and `tools/list`), and A2A (`https://api.leanupjs.org/.well-known/agent-card.json`). Endpoints cover Solana SPL rug-pull and concentration risk ($0.02), EVM & x402 settlement bytecode/hook analysis ($0.02), EVM token contract & DEX liquidity risk ($0.03), multi-chain EVM/Solana wallet risk ($0.02), SSRF-hardened URL safety & prompt-injection detection ($0.01), npm/PyPI package supply-chain & OSV checks ($0.01), MCP server tool-poisoning audits ($0.01), and DNS/RDAP takeover checks ($0.01). Paid calls settle accountlessly via x402 v2 exact USDC on Base (`eip155:8453`) with Ed25519 delivery receipts.
+
+### Category
+AI Security
+
+### Tags
+AI SECURITY,MCP,X402,USDC,BASE,ON-CHAIN SECURITY,SUPPLY CHAIN,AI AGENT
+
+### Links
+https://api.leanupjs.org<br>
+https://api.leanupjs.org/mcp<br>
+https://api.leanupjs.org/docs<br>
+https://api.leanupjs.org/openapi.json<br>
+https://api.leanupjs.org/.well-known/x402<br>
+https://api.leanupjs.org/.well-known/agent-card.json<br>
+
+</details>
 
 ## [AAAA-Nexus](https://atomadic.tech)
 
