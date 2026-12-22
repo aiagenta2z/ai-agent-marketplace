@@ -3761,6 +3761,31 @@ http://www.deepnlp.org/store/ai-agent/translation/pub-axtonliu-com/axtonliu-com<
 </details>
 
 # MARKETING AI AGENT
+## [Seonix](https://seonix.ai)
+![Seonix logo](https://seonix.ai/favicon-512.png)
+
+Plan, write and publish SEO articles for your own website, and check if ChatGPT and Gemini name the brand.
+
+<details>
+
+### Website
+https://seonix.ai
+
+### Description
+Seonix audits a site and builds a fix plan, reads Google Search Console, researches keywords, writes articles in 50+ languages and publishes them to WordPress, Shopify, Webflow, Ghost or Wix. AI agents can connect through the hosted MCP server.
+
+### Category
+MARKETING
+
+### Tags
+seo, content, site audit, ai search visibility, mcp
+
+### Links
+https://seonix.ai <br>
+https://seonix.ai/mcp <br>
+https://github.com/seonix-ai/mcp <br>
+
+</details>
 ## [Improvado AI Agent](https://improvado.io/products/ai-agent)
 ![Cross-channel campaign dashboard in Improvado](https://improvado.io/593ed35b7e7f144e5e0ec373/685d615ea056deda932a47d1_Marketing%20dashboard.webp)
 
