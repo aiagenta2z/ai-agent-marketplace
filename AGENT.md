@@ -12350,6 +12350,33 @@ https://codetrendy.com/llms.txt<br>
 
 </details>
 
+## [SitePatent](https://sitepatent.com)
+![thumbnail_picture](https://sitepatent.com/android-icon-192x192.png)
+
+Read-only MCP server for SitePatent, a directory of screened startups, tools and online products: agents can search listings, open a full listing profile, browse by category and find alternatives to a product. Streamable HTTP, no API key, no account.
+
+<details>
+
+### Website
+https://sitepatent.com
+
+### Description
+SitePatent is a discovery platform for startups, tools and online products, with listings screened and organized by category and tech stack. Its remote MCP server at https://sitepatent.com/api/mcp (Streamable HTTP, no API key, no account) exposes seven read-only tools: search_listings, get_listing, find_alternatives, browse_category, list_categories, get_trending and get_site_of_the_day. The server is published in the official MCP Registry as com.sitepatent/directory.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,DIRECTORY,STARTUPS,PRODUCT DISCOVERY,ALTERNATIVES,AI AGENT
+
+### Links
+https://sitepatent.com<br>
+https://sitepatent.com/mcp<br>
+https://sitepatent.com/.well-known/mcp/server.json<br>
+https://sitepatent.com/llms.txt<br>
+
+</details>
+
 ## [ArgonautWorks Accountless Agent Utilities](https://argonautworks.github.io/product-catalog/)
 ![thumbnail_picture](https://avatars.githubusercontent.com/u/312591046?v=4)
 
