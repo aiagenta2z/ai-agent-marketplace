@@ -37336,3 +37336,31 @@ https://www.echo99.app/free-ai-note-taker<br>
 https://www.echo99.app/meeting-summaries-mac<br>
 
 </details>
+# MARTLLM
+## [MartLLM](https://martllm.com/?ref=agent:ai-agent-marketplace)
+![thumbnail_picture](https://martllm.com/og/home.png)
+
+MartLLM is one API and one key for AI video, image, music, speech and text models, with a hosted Streamable HTTP MCP server so AI agents can make and price media inside a chat or coding session.
+
+<details>
+
+### Website
+https://martllm.com/?ref=agent:ai-agent-marketplace
+
+### Description
+MartLLM (martllm.com) gives developers and AI agents one OpenAI-compatible API key for video, image, music, speech and chat models (Veo, Kling, Seedance, FLUX and more). Agents (Claude, Claude Code, Codex, Cursor and other MCP clients) connect to the hosted MCP server at https://api.martllm.com/mcp with a MartLLM key to make pictures, videos, voice-overs and music, or to the keyless https://api.martllm.com/mcp/public server, which needs no account and returns the model catalog (list_models, get_model) and a free price quote for a request before it runs (quote). Billing is prepaid with top-ups from $5 and no subscription; a request that fails is not billed.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,AI AGENT,VIDEO GENERATION,IMAGE GENERATION,MUSIC GENERATION,TEXT TO SPEECH,LLM API,MEDIA API
+
+### Links
+https://martllm.com/?ref=agent:ai-agent-marketplace<br>
+https://martllm.com/docs/mcp<br>
+https://martllm.com/models<br>
+https://martllm.com/llms.txt<br>
+https://github.com/AL-Global-Org/martllm<br>
+
+</details>
