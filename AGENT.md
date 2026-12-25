@@ -8613,6 +8613,31 @@ https://fork.zone/api/mcp/core<br>
 
 </details>
 
+## [TestMu Embody](https://www.testmuai.com/embody/)
+
+Hosted MCP server that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus cloud Chrome over CDP.
+
+<details>
+
+### Website
+https://www.testmuai.com/embody/
+
+### Description
+TestMu Embody, from TestMu AI (formerly LambdaTest), gives coding agents and computer-use agents their own machine through one hosted MCP server (https://embody-mcp.lambdatest.com/mcp, Streamable HTTP, OAuth sign-in). Machine types: real iPhone, real Android phone, Android emulator, iOS Simulator on a macOS VM, macOS VM with Xcode, and Linux (Ubuntu) desktop. The agent leases a machine, looks at the screen, taps, types, clicks, runs shell commands, installs builds and reads device logs, then releases it; every machine is wiped when its lease ends. Billed per minute in credits, with a free plan of 500 credits and no card. Agent skills (embody, embody-browser) are Apache-2.0 at https://github.com/LambdaTest/embody.
+
+### Category
+AI Agent Platform
+
+### Tags
+AI AGENT PLATFORM,AGENT SANDBOX,COMPUTER USE,MOBILE USE,REAL DEVICES,IOS,ANDROID,MACOS,MCP,AI AGENT
+
+### Links
+https://www.testmuai.com/embody/<br>
+https://github.com/LambdaTest/embody<br>
+https://www.testmuai.com/support/docs/embody-overview/<br>
+
+</details>
+
 ## [agent-exec](https://agent-exec.448c.org)
 
 Accountless, pay-per-call services for software agents: sandboxed code execution, LLM chat, JSON-RPC to Base/Ethereum/Solana, gasless USDC transfers, storage, attestations, URL watches, disposable email inboxes, and risk checks. No account or API key, paid per call over x402 in USDC.
