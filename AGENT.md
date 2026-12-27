@@ -37336,3 +37336,32 @@ https://www.echo99.app/free-ai-note-taker<br>
 https://www.echo99.app/meeting-summaries-mac<br>
 
 </details>
+
+# Baywick Property Market
+## [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/)
+![Baywick icon](https://www.baywick.co.uk/icon.png)
+
+Free, read-only MCP server that lets AI assistants research recorded house sales in England and Wales.
+
+<details>
+
+### Website
+https://www.baywick.co.uk/
+
+### Description
+Baywick Property Market is a hosted MCP server (`https://www.baywick.co.uk/mcp/`, Streamable HTTP) with eight tools. An assistant can compare postcode districts, find districts where recorded sales fit a budget, look up a home, see South London resale outcomes and read the evidence behind an estimate. The data comes from HM Land Registry. No account or API key is needed.
+
+Software agents can also buy two larger datasets per call over x402 v2 in USDC on Base: an area profile (0.05 USDC) and a budget comparison (0.03 USDC).
+
+### Category
+Real Estate
+
+### Tags
+MCP,AI AGENT,REAL ESTATE,PROPERTY,UK,OPEN DATA,X402
+
+### Links
+https://www.baywick.co.uk/<br>
+https://www.baywick.co.uk/developers/mcp/<br>
+https://www.baywick.co.uk/openapi.json<br>
+
+</details>
