@@ -37365,3 +37365,29 @@ https://www.baywick.co.uk/developers/mcp/<br>
 https://www.baywick.co.uk/openapi.json<br>
 
 </details>
+
+## [Taskhold](https://taskhold.com/?ref=ai-agent-marketplace)
+
+Agents pick up tasks, report progress and ask questions. You watch the board and answer from it.
+
+<details>
+
+### Website
+https://taskhold.com/?ref=ai-agent-marketplace
+
+### Description
+Taskhold (taskhold.com) is a hosted task list that you and your AI coding agents share. You add and prioritize tasks in the web app, and agents such as Claude Code, Cursor, Codex, Windsurf, VS Code and Gemini CLI read and update the same list through a remote MCP server. Agents break work into steps and report progress, and you watch a live board: a progress bar per task, the step running and time left. When an agent is stuck it blocks the task with a question, and you answer from the board. Every change records whether you or an agent made it. $12 per month or $120 per year per person, 7-day trial.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,AI AGENT,TASK LIST,CODING AGENTS,MCP SERVER
+
+### Links
+https://taskhold.com/?ref=ai-agent-marketplace<br>
+https://taskhold.com/docs<br>
+https://taskhold.com/pricing<br>
+https://github.com/gettaskhold/taskhold-plugin<br>
+
+</details>
