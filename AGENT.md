@@ -37394,3 +37394,30 @@ https://martllm.com/llms.txt<br>
 https://github.com/AL-Global-Org/martllm<br>
 
 </details>
+
+## [BankBridge](https://bankbridge.money/?ref=ai-agent-marketplace)
+![thumbnail_picture](https://bankbridge.money/icon-512.png)
+
+Connect your bank once. Ask Claude, ChatGPT, Cursor or any MCP agent about balances, spending, subscriptions and investments.
+
+<details>
+
+### Website
+https://bankbridge.money/?ref=ai-agent-marketplace
+
+### Description
+BankBridge (bankbridge.money) is a hosted, read-only MCP server for personal bank, credit card and brokerage data. Connect your bank once through a regulated bank-linking flow, then ask Claude, ChatGPT, Cursor, Gemini, Codex or any MCP host about your balances, spending, recurring charges, monthly cashflow and investment holdings. It exposes 12 tools, none of which can move money, pay bills or place trades. Every tool call reads from the bank at request time, so BankBridge does not store balances, transactions or holdings. It covers more than 12,000 US institutions. $5/month or $50/year per connected bank, cancel any time.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,AI AGENT,MCP SERVER,BANK,PERSONAL FINANCE
+
+### Links
+https://bankbridge.money/?ref=ai-agent-marketplace<br>
+https://bankbridge.money/docs<br>
+https://bankbridge.money/pricing<br>
+https://github.com/bankbridge-money/bankbridge<br>
+
+</details>
