@@ -11494,6 +11494,32 @@ http://www.deepnlp.org/store/ai-agent/image-generator/pub-photoroomai-com/photor
 
 </details>
 
+## [Overchat](https://overchat.ai/mcp)
+![thumbnail_picture](https://cdn.prod.website-files.com/673728fe79d73c09073776cb/67375314778c5748e79cfb70_Header%20Icon%20Container.png)
+
+Image and video generation for people and for AI agents. Superchat Agent picks the model best suited for the request and returns the finished result, and Overchat MCP opens the same image and video tools to agents in other apps.
+
+<details>
+
+### Website
+https://overchat.ai/mcp
+
+### Description
+Superchat Agent in Overchat picks the model best suited for the request, then generates or edits the image or video and returns the finished result. Overchat works with 60 image and video models, including GPT Image 2.6, Nano Banana 3, Seedance 2.6 and Kling 4.0. Through Overchat MCP (https://api.overchat.ai/mcp, Streamable HTTP, OAuth 2.1 or API key), agents in Claude, ChatGPT, Claude Code, Codex and any app that supports remote MCP servers can use the same image and video tools: they create, edit, wait for the job and show the result in the chat. The Free plan has 100 credits a day; most video models need a paid plan, from $7/month.
+
+### Category
+Image Generator
+
+### Tags
+IMAGE GENERATOR,AI AGENT,VIDEO GENERATOR,IMAGE EDITING,TEXT TO IMAGE,TEXT TO VIDEO,MCP SERVER
+
+### Links
+https://overchat.ai/mcp<br>
+https://overchat.ai/help/mcp/tools<br>
+https://overchat.ai/pricing<br>
+
+</details>
+
 # CHATBOT AI AGENT
 ## [vox](https://www.vox.com/future-perfect/24114582/artificial-intelligence-agents-openai-chatgpt-microsoft-google-ai-safety-risk-anthropic-claude)
 ![thumbnail_picture](https://th.bing.com/th?id=ODLS.0ae9a587-2dac-4b6a-88aa-1633e0365a2b&w=32&h=32&qlt=94&pcl=fffffa&o=6&pid=1.2)
