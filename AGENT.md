@@ -3761,6 +3761,31 @@ http://www.deepnlp.org/store/ai-agent/translation/pub-axtonliu-com/axtonliu-com<
 </details>
 
 # MARKETING AI AGENT
+## [Grades.com](https://www.grades.com)
+![Grades.com logo](https://www.grades.com/icon-512.png)
+
+Review management for businesses with AI: reply drafts for every review, review requests, and a check of what ChatGPT, Gemini, Perplexity and Claude say about a business.
+
+<details>
+
+### Website
+https://www.grades.com
+
+### Description
+Grades.com collects a business's reviews from Google and other review sites into one inbox and drafts a reply for each one. It sends review requests by email and text, shows reviews on the business's own site with review widgets, and reports what AI assistants say about the business and which competitors they suggest (AI Reputation). AI agents can connect through the hosted Reviews MCP server (https://mcp.grades.com/mcp, OAuth or API key) or the REST API. Paid plans with a 14-day trial.
+
+### Category
+MARKETING
+
+### Tags
+reviews, review management, reputation, ai search visibility, mcp
+
+### Links
+https://www.grades.com <br>
+https://www.grades.com/product/reviews-mcp <br>
+https://github.com/smart-sites/grades-reviews-mcp <br>
+
+</details>
 ## [Seonix](https://seonix.ai)
 ![Seonix logo](https://seonix.ai/favicon-512.png)
 
