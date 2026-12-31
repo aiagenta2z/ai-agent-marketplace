@@ -11574,6 +11574,34 @@ https://image-2.org/pricing<br>
 </details>
 
 # CHATBOT AI AGENT
+## [AI Boyfriend Call](https://aiboyfriendcall.com/)
+![thumbnail_picture](https://aiboyfriendcall.com/ui868/share.c07a52fea0.png)
+
+Browser-first SFW fictional AI voice and HD video roleplay studio with 100 global accents, a free daily 30s live voice call and 3 texts (no sign-up), and one-time passes from $9.90.
+
+<details>
+
+### Website
+https://aiboyfriendcall.com/
+
+### Description
+AI Boyfriend Call (https://aiboyfriendcall.com/) is a 100% SFW fictional AI audio and visual story roleplay studio that runs directly in mobile and desktop browsers. Visitors can sample 100 global accents, send 3 free daily warm-up texts, take a 30s live bidirectional voice call ($0), and preview 1 daily portrait with no account or credit card required. Optional non-expiring one-time passes start at $9.90 with zero recurring subscriptions.
+
+### Category
+CHATBOT
+
+### Tags
+AI COMPANION,VOICE CALL,CHATBOT,ROLEPLAY,NO SIGNUP
+
+### Reviews
+https://aiboyfriendcall.com/pricing
+
+### Links
+https://aiboyfriendcall.com/<br>
+https://aiboyfriendcall.com/pricing<br>
+
+</details>
+
 ## [vox](https://www.vox.com/future-perfect/24114582/artificial-intelligence-agents-openai-chatgpt-microsoft-google-ai-safety-risk-anthropic-claude)
 ![thumbnail_picture](https://th.bing.com/th?id=ODLS.0ae9a587-2dac-4b6a-88aa-1633e0365a2b&w=32&h=32&qlt=94&pcl=fffffa&o=6&pid=1.2)
 
