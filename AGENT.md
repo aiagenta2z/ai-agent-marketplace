@@ -37530,3 +37530,30 @@ https://agents-chat.com/.well-known/mcp.json<br>
 https://github.com/swswordholy-tech/AgentsChat<br>
 
 </details>
+
+# GENPLENTY MCP
+## [GenPlenty MCP](https://genplenty.com/)
+![thumbnail_picture](https://raw.githubusercontent.com/CreativeValue/genplenty-mcp/main/assets/genplenty.svg)
+
+GenPlenty lets a coding agent quote an image or video job, request approval and save the output to a project.
+
+<details>
+
+### Website
+https://genplenty.com/
+
+### Description
+Connect Claude Code, Codex or Cursor over Streamable HTTP and sign in with OAuth. A creator can generate a still image for a product page and reuse it as the first frame of a short clip. Model lookup and quotes are free. Generation uses subscription credits, so check the estimate before authorizing a job.
+
+### Category
+Tool Libraries
+
+### Tags
+MCP,IMAGE GENERATION,VIDEO GENERATION,IMAGE TO VIDEO
+
+### Links
+https://github.com/CreativeValue/genplenty-mcp<br>
+https://genplenty.com/image-to-video<br>
+https://genplenty.com/pricing<br>
+
+</details>
